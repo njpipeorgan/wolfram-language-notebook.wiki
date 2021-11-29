@@ -1,3 +1,8 @@
+<!---
+## 0.0.3
+- Local kernels now use "ports" configuration correctly
+-->
+
 ## 0.0.2
 
 - Fix an issue that prevents rendering in `GridBox`
