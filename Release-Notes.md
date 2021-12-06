@@ -1,3 +1,9 @@
+## 0.0.5
+- Kernels can be correctly killed on Linux and MacOS.
+- The output of a cell will be cleared when the evaluation gives `Null` (no output).
+- Evaluations before kernel connection is kept at the pending state, instead of being stopped.
+- Fix rendering issues on MacOS.
+
 ## 0.0.4
 - Fix an issue that prevents computation kernel from launching when the path to `wolframscript` contains spaces.
 - `command` field in kernel configurations is now viewed as a whole command, instead of a command with arguments.
