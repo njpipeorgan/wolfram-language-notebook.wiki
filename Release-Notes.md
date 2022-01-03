@@ -1,3 +1,8 @@
+## 0.0.7
+- Fix a problem that inverts sub/super-scripts.
+- Fix the rendering of special characters on Linux.
+- `Legended` can be rendered correctly now.
+
 ## 0.0.6
 - Improve exporting markdown cells to Wolfram Notebook, supporting links, various text styles, and code.
 
