@@ -1,3 +1,11 @@
+## 0.0.8
+- `TeXForm` outputs are rendered as LaTeX equations by MathJax now.
+- Use `StartProcess` to launch the subkernel, avoiding terminal related kernel launching problems.
+- Notebook export
+  - Equations in markdown cells can be exported.
+  - Fix an issue that incorrectly parses line breaks in code cells.
+  - Support export notebooks as PDFs.
+
 ## 0.0.7
 - Fix a problem that inverts sub/super-scripts.
 - Fix the rendering of special characters on Linux.
