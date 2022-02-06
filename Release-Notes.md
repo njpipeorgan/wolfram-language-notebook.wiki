@@ -1,3 +1,9 @@
+<!--
+## 0.1.0
+- Fix the rendering of brackets with normal line height.
+- Support case-insensitive auto-completion.
+-->
+
 ## 0.0.8
 - `TeXForm` outputs are rendered as LaTeX equations by MathJax now.
 - Use `StartProcess` to launch the subkernel, avoiding terminal related kernel launching problems.
