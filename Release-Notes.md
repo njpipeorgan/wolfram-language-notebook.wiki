@@ -1,9 +1,7 @@
-<!--
-## 0.1.0
+## 0.0.9
 - Support case-insensitive auto-completion.
 - Fix the rendering of brackets with normal line height.
 - Fix ill-formed linkname on MacOS.
--->
 
 ## 0.0.8
 - `TeXForm` outputs are rendered as LaTeX equations by MathJax now.
