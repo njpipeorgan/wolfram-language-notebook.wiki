@@ -1,7 +1,7 @@
 ## 0.0.10
-- Empty lines are not evaluated now. [#24](../../issues/24)
-- Outputs during an evaluation (Print, Echo, etc.) are shown in time. [#19](../../issues/19)
-- Add an option to control whether image brightness shall be inverted in dark mode. [#23](../../issues/23)
+- Empty lines are not evaluated now. [#24](../issues/24)
+- Outputs during an evaluation (Print, Echo, etc.) are shown in time. [#19](../issues/19)
+- Add an option to control whether image brightness shall be inverted in dark mode. [#23](../issues/23)
 
 ## 0.0.9
 - Support case-insensitive auto-completion.
