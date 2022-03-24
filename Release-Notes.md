@@ -1,3 +1,7 @@
+## 0.0.10
+- Empty lines are not evaluated now.
+- Add an option to control whether image brightness shall be inverted in dark mode.
+
 ## 0.0.9
 - Support case-insensitive auto-completion.
 - Fix the rendering of brackets with normal line height.
