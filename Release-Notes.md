@@ -1,5 +1,6 @@
 ## 0.0.10
 - Empty lines are not evaluated now.
+- Outputs during an evaluation (Print, Echo, etc.) are shown in time.
 - Add an option to control whether image brightness shall be inverted in dark mode.
 
 ## 0.0.9
