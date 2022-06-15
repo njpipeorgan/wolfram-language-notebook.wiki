@@ -1,3 +1,8 @@
+## 0.1.0
+- Supports VS Code remote development.
+- Built-in language features, e.g. hover and completion, can be disabled in cases these are already provided by other tools (e.g. [Wolfram Language Server](https://github.com/kenkangxgwe/lsp-wl))
+- Fix a bug that changing kernel configuration requires the extension to be reloaded.
+
 ## 0.0.10
 - Empty lines are not evaluated now. [#24](../issues/24)
 - Outputs during an evaluation (Print, Echo, etc.) are shown in time. [#19](../issues/19)
