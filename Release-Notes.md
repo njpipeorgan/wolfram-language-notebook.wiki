@@ -1,3 +1,8 @@
+## 0.1.1
+- Images can be saved by right-clicking them.
+- ZeroMQ supports Apple's ARM processors.
+- The text in the documentation hover panel does line wrapping since VSCode 1.75.
+
 ## 0.1.0
 - Supports VS Code remote development.
 - Built-in language features, e.g. hover and completion, can be disabled in cases these are already provided by other tools (e.g. [Wolfram Language Server](https://github.com/kenkangxgwe/lsp-wl))
